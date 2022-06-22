@@ -1,0 +1,1812 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.hda.fbi.db2.test.Lab01Test" tests="4" skipped="0" failures="0" errors="0" timestamp="2020-05-24T18:35:47" hostname="Ridvans-MBP.fritz.box" time="0.005">
+  <properties/>
+  <testcase name="test1CategorySize" classname="de.hda.fbi.db2.test.Lab01Test" time="0.001"/>
+  <testcase name="test2QuestionSize" classname="de.hda.fbi.db2.test.Lab01Test" time="0.001"/>
+  <testcase name="test3CategoryObject" classname="de.hda.fbi.db2.test.Lab01Test" time="0.0"/>
+  <testcase name="test4QuestionObject" classname="de.hda.fbi.db2.test.Lab01Test" time="0.0"/>
+  <system-out><![CDATA[Wintersport
+Welches alpine Geschwisterpaar holte 6 der 9 von Liechtenstein gewonnenen olymp. Medaillen?
+1 - Ianica und Ivica Kostelic
+2 - Hanni und Andreas Wenzel
+3 - Macarena und Javier Simari Birkner
+4 - Pirmin und Heidi Zurgriggen
+Lösung: 2
+
+
+Unterhaltung
+Wie sind Shirley MacLaine und Warren Beatty verwandt?
+1 - Mann und Frau
+2 - Die Väter waren Brüder
+3 - Vetter und Kusine
+4 - Bruder und Schwester
+Lösung: 4
+
+
+Medizin
+In DMP-Programmen werden chronisch kranke Patienten systematisch behandelt. Wofür steht "DMP"?
+1 - Disease-Management-Progress
+2 - Disease-Management-Patient
+3 - Disease-Management-Programm
+4 - Disease-Management-Problems
+Lösung: 3
+
+
+Geographie
+Wie heißt der größte See Hessens?
+1 - Diemelsee
+2 - Twistesee
+3 - Edersee
+4 - Aartalsee
+Lösung: 3
+
+
+Reisen
+Für welches Exportprodukt ist Südafrika international bekannt?
+1 - Reis
+2 - Kiwi
+3 - Wein
+4 - Tee
+Lösung: 3
+
+
+High-Society
+Welchen Beruf übte Prinzessin Letizia vor ihrer Heirat mit Felipe von Spanien aus?
+1 - Krankenschwester
+2 - Journalistin
+3 - Friseurin
+4 - Rechtsanwältin
+Lösung: 2
+
+
+Literatur
+Wer gilt als der Verfasser der ältesten bekannten indischen Dramen?
+1 - Banabhatta
+2 - Jayakanthan
+3 - Akhandanand
+4 - Ashvaghosha
+Lösung: 4
+
+
+Erdkunde
+Die Stadt Pittsburgh gehört zu welchem amerikanischen Bundesstaat?
+1 - Ohio
+2 - Oklahoma
+3 - Oregon
+4 - Pennsylvania
+Lösung: 4
+
+
+Unterhaltung
+Welches war Hitchcocks letzter Film?
+1 - Familiengrab
+2 - Frenzy
+3 - Cocktail für eine Leiche
+4 - Marnie
+Lösung: 1
+
+
+Technik
+Abdul Ahad Mohmand war erster Raumfahrer welchen Landes?
+1 - Syrien
+2 - Saudi-Arabien
+3 - Kuwait
+4 - Afghanistan
+Lösung: 4
+
+
+Physik
+Welcher griechische Gelehrte formulierte die Gesetze des Schwerpunktes?
+1 - Kreon
+2 - Sokrates
+3 - Archimedes
+4 - Thales
+Lösung: 3
+
+
+Literatur
+Welche Haarfarbe hat das "Mädchen mit den Schwefelhölzern" im gleichnamigen Märchen?
+1 - rot
+2 - schwarz
+3 - braun
+4 - blond
+Lösung: 4
+
+
+Digital
+In welchen gängigen Größen werden externe Festplatten angeboten?
+1 - 1,8 / 2,5 / 3,5 Zoll
+2 - 7,5 / 5,25 Zoll
+3 - 3,5 / 5,25 / 8 Zoll
+4 - 3,25 / 3,5 Zoll
+Lösung: 1
+
+
+Pflanzen
+Welche Früchte wachsen an einem Johannisbrotbaum?
+1 - Beerenfrüchte
+2 - Hülsenfrüchte
+3 - Nüsse
+4 - Steinfrüchte
+Lösung: 2
+
+
+Reisen
+Wo befindet sich die Einkaufsstraße Zeil?
+1 - Köln
+2 - Frankfurt/M
+3 - Hamburg
+4 - Düsseldorf
+Lösung: 2
+
+
+Leute
+Welche berühme Person ist nicht 1959 verstorben?
+1 - Errol Flynn
+2 - Mario Lanza
+3 - Ernest Hemingway
+4 - Adrian Wettach
+Lösung: 3
+
+
+Geschichte
+Was bedeutet der Titel "Augustus" in deutsch?
+1 - der reich Begüterte
+2 - Kaiser
+3 - der Erhabene
+4 - erster Bürger
+Lösung: 3
+
+
+Politik
+Welcher Reichskanzler emigrierte 1934 in die USA?
+1 - Heinrich Brüning
+2 - Kurt von Schleicher
+3 - Wilhelm Cuno
+4 - Franz von Papen
+Lösung: 1
+
+
+Mehr Allgemeines
+Welche bayrische Region hat die größte Brauereidichte?
+1 - Schwaben
+2 - Oberfranken
+3 - Mittelfranken
+4 - Oberbayern
+Lösung: 2
+
+
+Reisen
+Wo landet man, wenn die Fluglinie "EVA Air" einen in ihr Herkunftsland befördert?
+1 - Taiwan
+2 - Usbekistan
+3 - USA
+4 - Seychellen
+Lösung: 1
+
+
+Unterhaltung
+Wo ist Popeye tätowiert?
+1 - An den Beinen
+2 - An den Armen
+3 - Auf der Brust
+4 - Auf dem Schulterblatt
+Lösung: 2
+
+
+Tiere
+Was für Tiere sind "Medusen"
+1 - Wasserflöhe
+2 - Mücken
+3 - Echsen
+4 - Quallen
+Lösung: 4
+
+
+Auto & Verkehr
+Zu welcher Tageszeit ist mit verstärktem Wildwechsel zu rechnen?
+1 - Punkt 12 Uhr
+2 - In den Mittagsstunden
+3 - Im Morgengrauen
+4 - Am frühen Nachmittag
+Lösung: 3
+
+
+Geographie
+Die offizielle Währung Arubas ist der...?
+1 - Aruba-Euro
+2 - Aruba-Florin
+3 - Aruba-Dollar
+4 - Aruba-Gulden
+Lösung: 2
+
+
+Mehr Allgemeines
+Was wird in einem Humidor aufbewahrt?
+1 - Zigarren
+2 - Akten
+3 - Briefmarken
+4 - Schalentiere
+Lösung: 1
+
+
+Technik
+Wofür steht die Abkürzung "RFID"?
+1 - radio-frequency identification
+2 - radio-frequency implementation
+3 - radio-frequency information
+4 - radio-frequency imagination
+Lösung: 1
+
+
+Sprache
+Womit ist man unterwegs, wenn man "per Pedes" unterwegs ist?
+1 - mit dem Bus
+2 - zu Fuß
+3 - mit dem Auto
+4 - mit dem Rad
+Lösung: 2
+
+
+Luft- & Raumfahrt
+Wann gelang das erste Kopplungsmanöver mit zwei bemannten Raumkapseln im Weltraum?
+1 - Am 3 März 1969 mit Apollo 9 und Apollo 10
+2 - Am 15 Mai 1963 mit Mercury 8 und Mercury 9
+3 - Am 16März 1966 mit Gemini 8 und Gemini 9
+4 - Am 16 Januar 1969 mit Sojus 4 und Sojus 5
+Lösung: 4
+
+
+Geschichte
+Was war die "Maginot-Linie"?
+1 - ein Teil der ehemaligen DDR-Grenzanlagen
+2 - ein Festungsgürtel aus riesigen Betonbunkern
+3 - ehemalige Grenze zwischen Nord- und Südvietnam
+4 - eine Seeblockade
+Lösung: 2
+
+
+Musik
+Aus welcher Operette stammt die Melodie: "Grüß euch Gott, alle miteinander"?
+1 - Der Vogelhändler
+2 - Die Fledermaus
+3 - Der Zigeunerbaron
+4 - Der Opernball
+Lösung: 1
+
+
+Medizin
+Zur Behandlung welcher Krankheit wird Chinin eingesetzt?
+1 - Hepatitis
+2 - Malaria
+3 - Pest
+4 - Tuberkulose
+Lösung: 2
+
+
+Geschichte
+Welcher Name bezeichnet nicht die gleiche Person?
+1 - Amenhotep
+2 - Amenophis
+3 - Mentuhotep
+4 - Echnaton
+Lösung: 3
+
+
+Geschichte
+Wann machte Bundeskanzler Brandt einen Kniefall, der in die Geschichte einging?
+1 - 7 Dezember 1970
+2 - 8 September 1969
+3 - 03 Oktober 1970
+4 - 13 November 1971
+Lösung: 1
+
+
+Geographie
+In welchem Land liegt der Thunersee?
+1 - Tunesien
+2 - Schweiz
+3 - Österreich
+4 - Deutschland
+Lösung: 2
+
+
+Wirtschaft
+An welchem Freitag stürzten die Weltbörsen ab und leiteten die Weltwirtschaftskrise ein?
+1 - Schwarzer Freitag
+2 - Freitag der 13.
+3 - Blauer Freitag
+4 - Blutiger Freitag
+Lösung: 1
+
+
+Film
+Welcher dieser Filme wurde im Jahr 1981 veröffentlicht?
+1 - Das Boot
+2 - Die Brücke am Kwai
+3 - Jurassic Park
+4 - Papillon
+Lösung: 1
+
+
+Geschichte
+In welchem Alter starb die vom Volk verehrte argentinische Präsidentengattin Evita Peron?
+1 - 33 Jahre
+2 - 45 Jahre
+3 - 57 Jahre
+4 - 63 Jahres
+Lösung: 1
+
+
+Geographie
+Wie heißt die Hauptstadt von Bulgarien?
+1 - Budapest
+2 - Sofia
+3 - Bukarest
+4 - Prag
+Lösung: 2
+
+
+Mehr Sport
+In welcher Stadt wurden am 27. April 1908 die IV. Olympischen Sommerspiele der Neuzeit eröffnet?
+1 - St Louis
+2 - Paris
+3 - Amsterdam
+4 - London
+Lösung: 4
+
+
+Sachsen-Anhalt
+Es gehört nicht zu den Aufgaben des deutschen Bundestages...
+1 - den Bundeskanzler/die Bundeskanzlerin zu wählen
+2 - die Bundesregierung zu kontrollieren
+3 - Gesetze zu entwerfen
+4 - das Bundeskabinett zu bilden
+Lösung: 4
+
+
+Schlager
+Vicky Leandros sang in einem ihrer Hits "Ja, ja, der ... , der ist schlau"?
+1 - Peter
+2 - Rainer
+3 - Günter
+4 - Theo
+Lösung: 1
+
+
+Medizin
+Das chirurgische Abtrennen eines endständigen Körperteils nennt man... ?
+1 - Hypotrichose
+2 - Transplantation
+3 - Amputation
+4 - Metabolismus
+Lösung: 3
+
+
+Leute
+In welcher Stadt ist Oscar Wilde verstorben?
+1 - Berlin
+2 - Lyon
+3 - London
+4 - Paris
+Lösung: 4
+
+
+Pop
+Wer belegte in der 5. Staffel von "DSDS" den 5. Platz?
+1 - Rania Zeriri
+2 - Sahra Drone
+3 - Monika Ivkic
+4 - Stella Salato
+Lösung: 1
+
+
+Mathematik
+940 - 23 x 2 = ?
+1 - 900
+2 - 890
+3 - 895
+4 - 894
+Lösung: 4
+
+
+Schlager
+Welche Band stammt aus Knittlingen bei Pforzheim?
+1 - Flippers
+2 - Truck Stop
+3 - Gebrüder Blattschuss
+4 - Cindy & Bert
+Lösung: 1
+
+
+Fußball
+Wie oft stand die Fußball-Nationalmannschaft von Polen bisher in einem EM-Finale?
+1 - 3 Mal
+2 - 5 Mal
+3 - 1 Mal
+4 - Nie
+Lösung: 4
+
+
+Geographie
+Wo entspringt die Werra?
+1 - im Erzgebirge
+2 - im Taunus
+3 - im Thüringer Schiefergebirge
+4 - im Fichtelgebirge
+Lösung: 3
+
+
+Film
+In der Kult-Komödie "Kuck mal, werd da spricht!" leiht Action-Star Bruce Willis Mollies Kind seine Stimme. Wie heißt es?
+1 - Johnny
+2 - Jimmy
+3 - Mikey
+4 - Danny
+Lösung: 3
+
+
+Pop
+Wie heißt der (lt. Hitparadenplatzierungen) größte Hit von "2 Unlimited"?
+1 - No Limit
+2 - Tribal Dance
+3 - Get Ready For This
+4 - No One
+Lösung: 1
+
+
+Mehr Musik
+Das Musical "Anatevka" kennt jeder, aber was war Anatevka?
+1 - ein Fluss ind der Ukraine
+2 - die Frau vom Milchmann Tevje
+3 - ein Stadtteil von Moskau
+4 - ein ukrainischens Dörfchen
+Lösung: 4
+
+
+Fußball
+Wie lautet der Spitzname von Italiens Kicker Sebastian Giovinco?
+1 - Atom-Ameise
+2 - Raketen-Biene
+3 - Explosions-Käfer
+4 - Blitz-Moskito
+Lösung: 1
+
+
+Stars
+Wer war der dritte Ehemann von Elizabeth Taylor?
+1 - Michael Wilding
+2 - Richard Burton
+3 - Michael Todd
+4 - John Warner
+Lösung: 3
+
+
+Luft- & Raumfahrt
+Welchem Hubschrauber gleicht der "Piasecki H-21"?
+1 - Westland Wasp
+2 - Sikorsky S-56
+3 - Sikorsky HH-53 C
+4 - CH-47 Chinook
+Lösung: 4
+
+
+Fußball
+Der Trainer welches Vereins sagte: "Wir wollen Meister werden, wir wissen nur noch nicht in welchem Jahrhundert."?
+1 - Arminia Bielefeld
+2 - TSG 1899 Hoffenheim
+3 - 1 FC Köln
+4 - Greuther Fürth
+Lösung: 1
+
+
+Ernährung
+Welche "Nuss" gibt es nicht?
+1 - Paranuss
+2 - Cashewnuss
+3 - Pekannuss
+4 - Malbennuss
+Lösung: 4
+
+
+TV
+Wer spielt die Tatort-Kommissarin Eva Saalfeld?
+1 - Eva Mattes
+2 - Katharina Böhm
+3 - Ulrike Kriener
+4 - Simone Thomalla
+Lösung: 4
+
+
+Geographie
+Das Karwendelgebirge gehört zu Österreich und...?
+1 - Deutschland
+2 - Italien
+3 - Tschechien
+4 - Schweiz
+Lösung: 1
+
+
+Stars
+Jean Giraud entwickelte die Kostüme für den Film Alien. Wie lautet der Spitzname dieses Zeichners?
+1 - Moebius
+2 - HR Giger
+3 - Algor
+4 - Korn
+Lösung: 1
+
+
+Erdkunde
+In welcher deutschen Stadt findet man den Baldeney See?
+1 - Schwerin
+2 - Freiburg
+3 - Chemnitz
+4 - Essen
+Lösung: 4
+
+
+Filmmusik
+Wer schrieb die Filmmusik zum Film: "Besser gehtâ€™s nicht"?
+1 - Mychael Danna
+2 - Jean-Michel Defaye
+3 - Thomas Newman
+4 - Hans Zimmer
+Lösung: 4
+
+
+Schlager
+Der Leichtathlet und Olympiasieger Martin Lauer wollte als Schlagersänger mit dem...?
+1 - Automobil nach Kiel
+2 - Fahrrad nach Paris
+3 - Taxi nach Texas
+4 - Schlauchboot nach Amerika
+Lösung: 3
+
+
+Reisen
+In welchem Land befindet sich der Salto Ã]]>&#x81;<![CDATA[ngel, der höchste Wasserfall der Erde?
+1 - Argentinien
+2 - Venezuela
+3 - Peru
+4 - Bolivien
+Lösung: 2
+
+
+Medizin
+Was ist nicht typisch für die Schlafstörung "Parasomnie"?
+1 - starkes Durstgefühl
+2 - Alpträume
+3 - Schlafwandeln
+4 - nächtliches Aufschrecken
+Lösung: 1
+
+
+Geschichte
+Wer wurde im Lorraine Motel in Memphis ermordet?
+1 - Robert Kennedy
+2 - John F Kennedy
+3 - Martin Luther King
+4 - Sharon Tate
+Lösung: 3
+
+
+Medizin
+Wer eine "Gingivitis" hat, leidet unter...?
+1 - Rippenfellentzündung
+2 - Bauchspeicheldrüsenentzündung
+3 - Lungenentzündung
+4 - Zahnfleischentzündung
+Lösung: 4
+
+
+Geschichte
+Wann fand die Teilung des römischen Reiches in Ost und West statt?
+1 - 395
+2 - 275
+3 - 415
+4 - 535
+Lösung: 1
+
+
+Rheinland-Pfalz
+In welchem Jahr wurde Hitler Reichskanzler?
+1 - 1936
+2 - 1933
+3 - 1927
+4 - 1923
+Lösung: 2
+
+
+Sprache
+Welcher Name kommt aus dem Friesischen und ist die Kurzform von Adelheid?
+1 - Linda
+2 - Anke
+3 - Elke
+4 - Heike
+Lösung: 3
+
+
+Geschichte
+Welcher Beruf war früher auch für das Zähneziehen zuständig?
+1 - Friseur
+2 - Metzger
+3 - Bäcker
+4 - Küfer
+Lösung: 1
+
+
+Klassik
+Welche dieser Opern ist nicht von Giuseppe Verdi?
+1 - Parsifal
+2 - Aida
+3 - Nabucco
+4 - La Traviata
+Lösung: 1
+
+
+Mehr Entertainment
+Dr. Mittendrein-Zwetschger ist aus Sketchen mit wem bekannt?
+1 - Dieter Hallervorden
+2 - Dieter Hildebrand
+3 - Diether Krebs
+4 - Loriot
+Lösung: 3
+
+
+Sprache
+Was bedeutet der lateinische Name Cölestina?
+1 - die Himmlische
+2 - die Strahlende
+3 - die Bußfertige
+4 - die Hochmütige
+Lösung: 1
+
+
+Digital
+PGP ist ein sehr bekanntes Verschlüsselungsprogramm.Wofür steht PGP?
+1 - Pretty Good Prevention
+2 - Pretty Good Permission
+3 - Pretty Good Privacy
+4 - Pretty Good Persistence
+Lösung: 3
+
+
+Wintersport
+Welcher Eishockey-Spieler wurde deutscher Bundestrainer?
+1 - Marco Sturm
+2 - Uwe Krupp
+3 - Erich Weide
+4 - Christian Ehrhoff
+Lösung: 2
+
+
+Fußball
+Auf welche dieser Mannschaften traf die deutsche Fußball-Nationalmannschaft während der Qualifikation zur EM 2012?
+1 - Färöer
+2 - Aserbaidschan
+3 - Rumänien
+4 - Armenien
+Lösung: 2
+
+
+Black & Hip Hop
+In welchem Jahr kam Stacy "Fergie" Ferguson in die Band: "The Black Eyed Peas"?
+1 - 1989
+2 - 2005
+3 - 2003
+4 - 1999
+Lösung: 3
+
+
+Allgemein
+Welcher berühmte Satz ist vom Philosophen Seneca überliefert?
+1 - Non scholae, sed vitae discimus
+2 - Vitae et scholae discimus
+3 - Non vitae, sed scholae discimus
+4 - Non scholae, non vitae discimus
+Lösung: 3
+
+
+Sprichwörter
+Wie heißt das Sprichwort? Rom ist auch nicht an einem Tag...
+1 - zerstört worden
+2 - erkundet worden
+3 - erbaut worden
+4 - erforscht worden
+Lösung: 3
+
+
+Mehr Wissen
+Der einz. US-Präsident, d. nie durch v. Volk best. Wahlmänner gewählt o. bestätigt wurde, war ...?
+1 - Jimmy Carter
+2 - Ronald W Reagan
+3 - Gerald Ford
+4 - Lyndon B Johnson
+Lösung: 3
+
+
+Filmmusik
+Wer schrieb die Filmmusik zum Film: "Es war einmal in Amerikaâ€œ?
+1 - Walter Jurmann
+2 - John Barry
+3 - Ennio Morricone
+4 - Michael Kamen
+Lösung: 3
+
+
+Geographie
+Auf welcher Insel befindet sich der Kilauea, der größte aktive Vulkan der Erde?
+1 - Kamtschatka
+2 - Hawaii
+3 - Fidji
+4 - Cook-Islands
+Lösung: 2
+
+
+Technik
+Wo findet man "Bügelschlösser"?
+1 - an Lastkraftwagen
+2 - an Kinderrollern
+3 - an Fahrrädern
+4 - auf Segelbooten
+Lösung: 3
+
+
+Literatur
+Wer schrieb 1523 das Gedicht "Die Wittenbergisch Nachtigall"?
+1 - Wolfram von Eschenbach
+2 - Hans Sachs
+3 - Christian Morgenstern
+4 - Novalis
+Lösung: 2
+
+
+Fußball
+Giovanni Trapattoni ist bekannt für seine verbalen Patzer. Sein bekanntester Ausspruch ist: "Ich habe..."?
+1 - genug
+2 - Schluss
+3 - Feierabend
+4 - fertig
+Lösung: 4
+
+
+Politik
+Wie oft kann ein US-Präsident maximal wiedergewählt werden?
+1 - zweimal
+2 - einmal
+3 - gar nicht
+4 - unbegrenzt
+Lösung: 2
+
+
+Mehr Allgemeines
+Was ist die GOLF EUROPE?
+1 - Europa-Meisterschaft der Golfer
+2 - 1 Rang in der europäischen Golfliste
+3 - Ein Intern Golfturnier
+4 - Internationale Fachmesse für den Golfsport
+Lösung: 4
+
+
+Pflanzen
+Was ist eine Sykomore?
+1 - Feigenbaum
+2 - Dattelpalme
+3 - Olivenbaum
+4 - Oleanderstrauch
+Lösung: 1
+
+
+Ernährung
+Ein Heißgetränk aus starkem Kaffee, Zucker, Rum und einer Sahnehaube ist ein...?
+1 - Pharisäer
+2 - Halligtee
+3 - Friesenkaffee
+4 - Aufsetzer
+Lösung: 1
+
+
+Gesellschaft
+Welchen Wert hat der Baumschmuck des 2010 in einem Luxushotel in Abu Dhabi aufgestellten Weihnachtsbaumes?
+1 - 1 Million Dollar
+2 - 20,5 Millionen Dollar
+3 - 11,5 Millionen Dollar
+4 - 52,3 Millionen Dollar
+Lösung: 3
+
+
+Technik
+Wann wurde das erste Mal der Begriff Internet verwendet?
+1 - 1980
+2 - 1974
+3 - 1978
+4 - 1976
+Lösung: 2
+
+
+Geographie
+Colombo ist die Hauptstadt von welchem Staat?
+1 - Sri Lanka
+2 - Thailand
+3 - Indien
+4 - Vietnam
+Lösung: 1
+
+
+Schlager
+Olaf Malolepski singt jetzt alleine Schlager. Er gehörte vorher zu ...?
+1 - den Flippers
+2 - der Gruppe Wind
+3 - den Klostertalern
+4 - der Gruppe Pur
+Lösung: 1
+
+
+Geographie
+Garmisch-Partenkirchen liegt im Bundesland...?
+1 - Hessen
+2 - Bayern
+3 - Rheinland-Pfalz
+4 - Saarland
+Lösung: 2
+
+
+Wirtschaft
+Wohin exportieren die Entwicklungsländer hauptsächlich?
+1 - in Nationalstaaten
+2 - in Volksstaaten
+3 - in Industriestaaten
+4 - in alle Staaten
+Lösung: 3
+
+
+Technik
+Wie nennt man Internet-Anwendungen & Seiten, d. von Nutzern gelesen und geändert werden können?
+1 - Blogosphäre
+2 - Homepage
+3 - Weblog
+4 - Wiki
+Lösung: 4
+
+
+Auto & Verkehr
+In welchem Jahr präsentierte sich der Sicherheitsgurt zum ersten Mal auf der IAA?
+1 - 1954
+2 - 1921
+3 - 1892
+4 - 1961
+Lösung: 4
+
+
+Tiere
+Welcher Wal taucht am tiefsten?
+1 - Pottwal
+2 - Blauwal
+3 - Grauwal
+4 - Walhai
+Lösung: 1
+
+
+Geschichte
+Wo startete die Titanic ihre Jungfernfahrt?
+1 - London
+2 - Rochester
+3 - Southampton
+4 - Liverpool
+Lösung: 3
+
+
+Unterhaltung
+Welchen Job hat der Best Boy bei amerikanischen Filmproduktionen?
+1 - Er verfeinert die visuellen Effekte in der Nachbearbeitung der Streifens.
+2 - Er doubled risikoreiche Aktionen des Stars.
+3 - Er berät das Set über den Einsatz der richtigen Schusswaffen.
+4 - Als ausgebildeter Elektriker assistiert er bei kniffligen Technik-Fragen.
+Lösung: 4
+
+
+Sprache
+Woher stammt vermutlich die Redewendung "kalte Füße bekommen"?
+1 - vom illegalen Glücksspiel
+2 - vom Bergsteigen
+3 - von blinden Passagieren auf Frachtschiffen
+4 - vom Kohlenmangel im ersten Weltkrieg
+Lösung: 1
+
+
+Digital
+In welchem Jahr wurde die Internationale Funkausstellung dauerhaft in Berlin platziert?
+1 - 1924
+2 - 1980
+3 - 1971
+4 - 1950
+Lösung: 3
+
+
+Literatur
+Was gehört nicht zu den Aufgaben des ehemaligen Soldaten im Märchen "Das blaue Licht"?
+1 - Lebensmittel einkaufen gehen
+2 - Garten umgraben
+3 - das blaue Licht aus dem leeren Brunnen holen
+4 - ein Fuder Holz spalten
+Lösung: 1
+
+
+Mehr Allgemeines
+Welche historische Figur inspirierte Bram Stoker zur Erschaffung des "Grafen Dracula"?
+1 - Lucrezia Borgia
+2 - Vlad III
+3 - Gräfin Bathory
+4 - Nero
+Lösung: 2
+
+
+Astronomie
+Welche Aussage über Rote Zwerge trifft zu?
+1 - erzeugen keine Wasserstofffusion
+2 - haben eine höherere Temperatur als die Sonne
+3 - sind die größten aktiven Sterne
+4 - sind die kleinsten aktiven Sterne
+Lösung: 4
+
+
+Schlager
+Wer sang 1971 vom "Silvermoon-Baby"?
+1 - Chris Roberts
+2 - Howard Carpendale
+3 - Randolph Rose
+4 - Bernd Clüver
+Lösung: 3
+
+
+Politik
+Zu was können sich die Mitglieder des Deutschen Bundestages (MdB) zusammenschliessen?
+1 - Gangs
+2 - Vereine
+3 - Fraktionen
+4 - Gemeinschaften
+Lösung: 3
+
+
+Sprache
+Was ist ein Synonym für "kryptisch"?
+1 - geheimnisvoll
+2 - bedeutungsvoll
+3 - erwartungsvoll
+4 - ahnungsvoll
+Lösung: 1
+
+
+Pflanzen
+Blume des Jahres 2005 war der Große...?
+1 - Kleintopf
+2 - Friesentopf
+3 - Scheppertopf
+4 - Klappertopf
+Lösung: 4
+
+
+Religion & Mythen
+Was bedeutet in Sanskrit der Name des Gottes Ganesha?
+1 - Herr der Elefanten
+2 - Herr der Scharen
+3 - Her der Wälder
+4 - Herr der Menschen
+Lösung: 2
+
+
+Film
+Welcher dieser Filme erschien im Jahr 1968?
+1 - Der Flug des Phönix
+2 - Spiel mir das Lied vom Tod
+3 - Hatari!
+4 - Marnie
+Lösung: 2
+
+
+Geographie
+In welchem Land liegt die Stadt Lillehammer?
+1 - Dänemark
+2 - Finnland
+3 - Schweden
+4 - Norwegen
+Lösung: 4
+
+
+Kunst
+Wer malte das Gemälde "Triumph der Galatea"?
+1 - Guido Reni
+2 - Tizian
+3 - El Greco
+4 - Raffael
+Lösung: 4
+
+
+Tiere
+Die hier aufgezählten Vögel sind europäische Brutvögel. Welcher gehört nicht dazu?
+1 - Roter Ara
+2 - Alexandersittich
+3 - Mönchssittich
+4 - Halsbandsittich
+Lösung: 1
+
+
+Sprache
+Eine "Pizza Funghi" enthält in der Regel...?
+1 - Tomaten, Käse, Schinken, Ananas
+2 - Tomaten, Käse, Salami, Schinken
+3 - Tomaten, Käse, Sardellen, Oliven
+4 - Tomaten, Käse, Champignons
+Lösung: 4
+
+
+Film
+Wen spielt Michelle Pfeiffer in dem Film: "Wolf - Das Tier im Manne"?
+1 - Laura Randall
+2 - Charlotte Alden
+3 - Charlotte Randall
+4 - Laura Alden
+Lösung: 4
+
+
+Schlager
+Wie lautet der Musik-Titel von Marianne Rosenberg vollständig: "Er Gehört Zu ..."?
+1 - Mir
+2 - Seiner Frau
+3 - Ihr
+4 - Dir
+Lösung: 1
+
+
+Geschichte
+Welches Buch druckte Gutenberg zwischen 1452 u. 1456 mit dem von ihm neu entwickelten Druckverfahren
+1 - den Katechismus
+2 - die "Göttliche Komödie" von Dante Alighieri
+3 - die Bibel
+4 - das Evangelium nach Matthäus
+Lösung: 3
+
+
+Tiere
+Unter welchem Namen ist der Grunzochse besser bekannt?
+1 - Yak
+2 - Wisent
+3 - Büffel
+4 - Bison
+Lösung: 1
+
+
+Rock
+In welcher Hardrockband war David Lee Roth der 1. Sänger?
+1 - Deep Purple
+2 - Van Halen
+3 - Def Leppard
+4 - KISS
+Lösung: 2
+
+
+Sprache
+Wer etwas sucht, das nur Vorteile hat, wünscht sich redensartlich eine...?
+1 - eierlegende Wollmilchsau
+2 - eierlegende Fleischhonigbiene
+3 - milchgebende Fleischwollhenne
+4 - nektarsammelnde Eiermilchkuh
+Lösung: 1
+
+
+Mehr Wissen
+Welcher griechische Gott soll den ersten Weinstock gepflanzt haben?
+1 - Zeus
+2 - Amor
+3 - Dionysos
+4 - Eros
+Lösung: 3
+
+
+Erdkunde
+Welches Bundesland grenzt an Luxemburg?
+1 - Rheinland-Pfalz
+2 - Baden-Württemberg
+3 - Nordrhein-Westfalen
+4 - Hessen
+Lösung: 1
+
+
+Geschichte
+Welcher "Outlaw" war mit 21 Jahren angeblich nach einigen Quellen schon 21-facher Mörder?
+1 - Schinderhannes
+2 - Klaus Störtebecker
+3 - Michael Kohlhaas
+4 - Billy the Kid
+Lösung: 4
+
+
+Astronomie
+Was ist der Hauptbestandteil der Sonne?
+1 - Wasserstoff
+2 - Helium
+3 - Uranium
+4 - Neon
+Lösung: 1
+
+
+Wirtschaft
+Was ist nicht Teil des SWIFT-Codes?
+1 - Ländercode
+2 - Bankcode
+3 - Kennzeichnung der Branche
+4 - Kennzeichnung der Filiale
+Lösung: 3
+
+
+Geographie
+In welchem Mittelgebirge entspringt die Schlitz?
+1 - Taunus
+2 - Knüll
+3 - Rhön
+4 - Vogelsberg
+Lösung: 4
+
+
+Film
+Welche Schauspielerin verkörpert die Anna in "Keinohrhasen"?
+1 - Nora Tschirner
+2 - Brigitte Zeh
+3 - Barbara Rudnik
+4 - Alwara Höfels
+Lösung: 1
+
+
+Erdkunde
+Was ist die Tauber?
+1 - Ein Mittelgebirge
+2 - Ein Fluss
+3 - Eine Einkaufsstraße in Saarbrücken
+4 - Eine Landschaft in Sachsen-Anhalt
+Lösung: 2
+
+
+Bayern
+In Deutschland darf man wählen. Was bedeutet das?
+1 - Alle Einwohner in Deutschland müssen wählen
+2 - Nur verheiratete Personen dürfen wählen
+3 - Nur Personen mit festem Arbeitsplatz dürfen wählen
+4 - Deutsche Staatsangehörige dürfen ab 18 wählen
+Lösung: 4
+
+
+Geographie
+Welche Insel gehört nicht zu den Balearen?
+1 - Menorca
+2 - Formentera
+3 - Ibiza
+4 - Kreta
+Lösung: 4
+
+
+Medizin
+Was sind EHEC?
+1 - Escherichia (E) coli-Bakterien
+2 - Escherichia (E) carotin-Erreger
+3 - Escherichia (E) crebs-Zellen
+4 - Escherichia (E) cali-Keime
+Lösung: 1
+
+
+Geschichte
+Wann wurde Peking zur Hauptstadt der Ming-Dynastie?
+1 - 1271
+2 - 1421
+3 - 1567
+4 - 1387
+Lösung: 2
+
+
+Digital
+Wozu benötigt der Computer einen Bus?
+1 - Statusleiste
+2 - Programmierung
+3 - Dekodierung
+4 - Datenübertragung innerhalb eines PC-Systems
+Lösung: 4
+
+
+Geographie
+Wie heißt die Hauptstadt von Niger?
+1 - Harare
+2 - Dakar
+3 - Niamey
+4 - Belgrad
+Lösung: 3
+
+
+Wintersport
+In welchem Ort liegt die Heini-Klopfer-Skiflugschanze?
+1 - Klingenthal
+2 - Oberwiesenthal
+3 - Oberstdorf
+4 - Garmisch-Partenkirchen
+Lösung: 3
+
+
+Fußball
+Wie viele von 50 absolvierten Länderspielen verlor Garrincha mit der brasilianischen Nationalmannschaft lediglich?
+1 - vier
+2 - eines
+3 - drei
+4 - zwei
+Lösung: 2
+
+
+Wirtschaft
+Wann wurde der US-Paketdienst UPS gegründet?
+1 - 1917
+2 - 1938
+3 - 1889
+4 - 1907
+Lösung: 4
+
+
+TV
+Der deutsche Showmaster Thomas Gottschalk heißt mit vollem Namen ...?
+1 - Thomas Dominik Gottschalk
+2 - Thomas Maria Gottschalk
+3 - Thomas Joachim Gottschalk
+4 - Thomas Johannes Gottschalk
+Lösung: 4
+
+
+Sprüche
+Wovon trennt man die Spreu?
+1 - vom Mais
+2 - vom Weizen
+3 - vom Mohn
+4 - vom Heu
+Lösung: 2
+
+
+Stars
+Welche Provokation leistete sich Lady Gaga bei ihrem Konzertauftritt im US-Bundesstaat New Jersey?
+1 - Striptease auf der Showbühne
+2 - Müllberge auf der Showbühne
+3 - Rauchen auf der Showbühne
+4 - Trinken auf der Showbühne
+Lösung: 3
+
+
+Leute
+Von wem stammt der Satz: "Alle Tage sind gleich lang, jedoch verschieden breit"?
+1 - Hape Kerkeling
+2 - Otto
+3 - Udo Lindenberg
+4 - Jürgen von der Lippe
+Lösung: 3
+
+
+Digital
+In welchem Jahr gab es die erste HDTV-Vorführung auf der IFA?
+1 - 1974
+2 - 2001
+3 - 1990
+4 - 1985
+Lösung: 4
+
+
+Wintersport
+In welcher Saison wurde Alberto Tomba Gesamtweltcupsieger im alpinen Skisport?
+1 - 1993/94
+2 - 1994/95
+3 - 1992/93
+4 - 1995/96
+Lösung: 2
+
+
+Klassik
+Welcher Komponist hat eine eigene Variante des Schachspiels erfunden?
+1 - Paul Hindemith
+2 - Olivier Messiaen
+3 - Igor Stravinsky
+4 - Arnold Schönberg
+Lösung: 4
+
+
+Liebe & Sex
+Wie lange wirken Verhütungspflaster?
+1 - 1 Tag
+2 - 1 Monat
+3 - 1 Woche
+4 - 12 Stunden
+Lösung: 3
+
+
+Ernährung
+Spumante ist eine Sammelbezeichnung für Schaumweine aus...?
+1 - Frankreich
+2 - Portugal
+3 - Spanien
+4 - Italien
+Lösung: 4
+
+
+TV
+Dieter Bohlen fand, Kandidaten Ines Redjeb aus der DSDS-Staffel 2010 sieht aus wie ...?
+1 - Beyoncé
+2 - Kelly Rowland
+3 - Lady Gaga
+4 - Britney Spears
+Lösung: 1
+
+
+Religion & Mythen
+Wie heißt das Hauptwerk des Judentums?
+1 - Talmud
+2 - Kabbala
+3 - Mischna
+4 - Thora
+Lösung: 1
+
+
+Geographie
+In welchem Mittelgebirge findet man den Buntsandstein-Höhenzug "Meulenwald"?
+1 - im Taunus
+2 - im Odenwald
+3 - im Spessart
+4 - in der Eifel
+Lösung: 4
+
+
+Unterhaltung
+Wie hieß Ciminos Vietnamfilm mit Robert de Niro und Meryl Streep?
+1 - Good Morning, Vietnam
+2 - Die durch die Hölle gehn
+3 - Apokalypse Now
+4 - Platoon
+Lösung: 2
+
+
+Mathematik
+67 - 34 = ?
+1 - 33
+2 - 35
+3 - 29
+4 - 38
+Lösung: 1
+
+
+Leute
+Was war Fridtjof Nansen nicht?
+1 - Friedensnobelpreisträger
+2 - Botaniker
+3 - Polarforscher
+4 - Politiker
+Lösung: 2
+
+
+Film
+Welcher Tanz-Star spielte eine Hauptrolle in "Xanadu"?
+1 - Patrick Swayze
+2 - Gene Kelly
+3 - John Travolta
+4 - Fred Astaire
+Lösung: 2
+
+
+Stars
+In welcher Stadt wurde Christoph Waltz geboren?
+1 - Salzburg
+2 - Wien
+3 - Berlin
+4 - München
+Lösung: 2
+
+
+Gesellschaft
+Wo findet alljährlich das Kinderfest "Kinderzeche" statt?
+1 - Dortmund
+2 - Dinkelsbühl
+3 - Bochum
+4 - Herne
+Lösung: 2
+
+
+Reisen
+Die Freiheitsstatue war ein Geschenk Frankreichs an die USA. Zu welchem Anlass wurde die Gigantin verschenkt?
+1 - Zum Ende des ersten Weltkriegs
+2 - Zum Gedenken an die ersten Siedler aus Frankreich
+3 - Zum 300 Jubiläum der Entdeckung Amerikas
+4 - Zum 100 Jubiläum der Declaration of Independence
+Lösung: 4
+
+
+TV
+Wer war "Mister Pumpernickel"?
+1 - Wim Thoelke
+2 - Chris Howland
+3 - Ilja Richter
+4 - Hans Rosenthal
+Lösung: 2
+
+
+Geschichte
+Wo fand die Schlacht statt, durch die die Normannen die Herrschaft in England errangen?
+1 - in Straßburg
+2 - in Middlesbrough
+3 - in Hastings
+4 - in Edinburgh
+Lösung: 3
+
+
+Religion & Mythen
+Wie nannte man im 16. Jahrhundert die Calvinisten in Frankreich?
+1 - Hugenotten
+2 - Waldenser
+3 - Albigenser
+4 - Katharer
+Lösung: 1
+
+
+Leute
+Welchen französischen König heiratete die in Wien geborene Marie Antoinette, spätere Königin von Frankreich?
+1 - Ludwig XIV
+2 - Heinrich IV
+3 - Ludwig XVI
+4 - Karl IX
+Lösung: 3
+
+
+Mehr Allgemeines
+Woher kennt man die Comicfigur "Lurchi"?
+1 - Romika- Werbeträger
+2 - Werbefigur von Deichmann-Schuhe
+3 - Sympathieträger für die Schuhmarke Salamander
+4 - Elefanten-Schuh Maskottchen
+Lösung: 3
+
+
+Geschichte
+Wie heißen die Thronfolge-Kriege im England des 15. Jahrhunderts?
+1 - Ritterkriege
+2 - Königskriege
+3 - Kaiserkriege
+4 - Rosenkriege
+Lösung: 4
+
+
+Erdkunde
+Wo findet man die Volksgruppe der Wahhabiten?
+1 - Ägypten
+2 - Aserbaidschan
+3 - Iran
+4 - Afghanistan
+Lösung: 1
+
+
+Mehr Allgemeines
+Wo begann 1988 mit einem Banküberfall ein über zwei Tage dauerndes Geiseldrama, das zwei Todesopfer forderte?
+1 - Essen
+2 - Gladbeck
+3 - Bochum
+4 - Düsseldorf
+Lösung: 2
+
+
+Mehr Allgemeines
+Wie lauten die ersten Worte der Österreichischen Bundeshymne?
+1 - Land der Arbeiter
+2 - Land der Sänger und der Tänzer
+3 - Land der Äcker und der Felder
+4 - Land der Berge, Land am Strome
+Lösung: 4
+
+
+TV
+Wer spielte die weibliche Hauptrolle in Woody Allens: "Manhattan"?
+1 - Diane Keaton
+2 - Meryl Streep
+3 - Meg Ryan
+4 - Sandra Bullock
+Lösung: 1
+
+
+Gesellschaft
+Welches Unternehmen gründete der Tischlermeister Ole Kirk Christiansen 1932?
+1 - Husqvarna
+2 - Velux
+3 - Ikea
+4 - Lego
+Lösung: 4
+
+
+Geschichte
+Wer oder was waren Ende des 14. Jahrhunderts die Bengler?
+1 - umherziehende Gruppe von Räubern und Mördern
+2 - Ritterbund des hessischen und westfälischen Adels
+3 - reisende Handwerker verschiedener Gewerke
+4 - ein kleiner christlicher Orden
+Lösung: 2
+
+
+Erdkunde
+Auf welcher Kanarischen Insel befindet sich der 1501 Meter hohe Pico Malpaso?
+1 - La Gomera
+2 - Lanzarote
+3 - Fuerteventura
+4 - El Hierro
+Lösung: 4
+
+
+Mehr Musik
+Wie heißt der Song-Titel richtig: Alles hat ein Ende nur...?
+1 -  die Wurst hat zwei
+2 -  ich find keins
+3 -  das ist mir einerlei
+4 -  du findest keins
+Lösung: 1
+
+
+Wirtschaft
+Wie hieß der Schokoriegel "Twix" in Deutschland früher?
+1 - Raider
+2 - Rider
+3 - Reider
+4 - Flix
+Lösung: 1
+
+
+Digital
+Was bedeutet Overclocking in der EDV-Sprache?
+1 - Abstellen des PC-Prozessors
+2 - Ãœbertakten des PC-Prozessors
+3 - Untersuchung des PC-Prozessors
+4 - Austauschen des PC-Prozessors
+Lösung: 2
+
+
+Sprache
+Wie heißt "Rumänien" in der Landessprache?
+1 - Rumania
+2 - RomÃªnia
+3 - RomÃ¢nia
+4 - Roumanie
+Lösung: 3
+
+
+Erdkunde
+Ab welcher Stadt ist die Donau schiffbar?
+1 - Ulm
+2 - Ingolstadt
+3 - Regensburg
+4 - Passau
+Lösung: 3
+
+
+Sprüche
+Was einen redensartlich am Vorwärtskommen hindert, bezeichnet man als ...?
+1 - Stein im Brett
+2 - Floh im Ohr
+3 - Klotz am Bein
+4 - Haar in der Suppe
+Lösung: 3
+
+
+Geographie
+Die Meeresenge"Palkstraße" befindet sich zwischen...?
+1 - Mosambique und Madagaskar
+2 - der Türkei und Griechenland
+3 - Spanien und Marokko
+4 - Indien und Sri Lanka
+Lösung: 4
+
+
+Erdkunde
+Zu welchem Land gehört Bouvet Island?
+1 - USA
+2 - Norwegen
+3 - Kanada
+4 - Schweden
+Lösung: 2
+
+
+Erdkunde
+Wo enstpringt die Saar?
+1 - Schwarzwald
+2 - Hunsrück
+3 - Vogesen
+4 - Taunus
+Lösung: 3
+
+
+TV
+Wie hieß ein Komikerduo aus der DDR?
+1 - Rolf Hoppe & Heinz Quermann
+2 - Lutz Stückrath & Herbert Köfer
+3 - Rolf Herricht & Hans-Joachim Preil
+4 - Alfred Müller & Heinz Schubert
+Lösung: 3
+
+
+Geographie
+Bad Hersfeld liegt im Bundesland...?
+1 - Saarland
+2 - Thüringen
+3 - Niedersachsen
+4 - Hessen
+Lösung: 4
+
+
+Mathematik
+11 x 22 = ?
+1 - 231
+2 - 222
+3 - 242
+4 - 262
+Lösung: 3
+
+
+Sprichwörter
+Was sagte Konfuzius? "Nur die Weisesten und die Dümmsten...
+1 - können sich nicht ändern"
+2 - genießen das Leben"
+3 - ändern die Welt"
+4 - bleiben am Leben"
+Lösung: 1
+
+
+Politik
+Von welchem Bundespräsident wurde Helmut Kohl vereidigt, als er das erste Mal Bundeskanzler wurde?
+1 - Roman Herzog
+2 - Walter Scheel
+3 - Karl Carstens
+4 - Richard von Weizsäcker
+Lösung: 3
+
+
+Leute
+Wer sagte "Alles Wissen geht aus einem Zweifel hervor und endet in einem Glauben"?
+1 - Anette von Droste-Hülshoff
+2 - Katharina von Bora
+3 - Marie von Ebner-Eschenbach
+4 - Hildegard von Bingen
+Lösung: 3
+
+
+Unterhaltung
+Im wie vielten Teil von Alien spielte Winona Ryder mit?
+1 - vierten
+2 - dritten
+3 - zweiten
+4 - ersten
+Lösung: 1
+
+
+Fußball
+Von welchem Verein wechselte der Fußballspieler "Hulk" 2008 zum FC Porto?
+1 - Vissel Kobe
+2 - Tokyo Verdy
+3 - Sagan Tosu
+4 - Kawasaki Frontale
+Lösung: 2
+
+
+Religion & Mythen
+Womit besiegte David den Riesen Goliath?
+1 - mit seinen bloßen Händen
+2 - mit einem Schwert
+3 - mit einer Steinschleuder
+4 - mit Gift
+Lösung: 3
+
+
+Leute
+Wo wurde die deutsche Politikerin Rita Süssmuth geboren?
+1 - Wuppertal
+2 - Hannover
+3 - Leverkusen
+4 - Heidelberg
+Lösung: 1
+
+
+Black & Hip Hop
+Welcher deutsche Rapper ist ein "Rebell ohne Grund"?
+1 - Casper
+2 - Prinz Pi
+3 - Cro
+4 - Vega
+Lösung: 2
+
+
+Geschichte
+In welchem Jahr wurde der letzte Staufer, Konradin, hingerichtet?
+1 - 1012
+2 - 1268
+3 - 1156
+4 - 1304
+Lösung: 2
+
+
+Mehr Lifestyle
+Mit welchem Schauspieler war Supermodel Cindy Crawford von 1991 bis 1995 verheiratet?
+1 - Richard Gere
+2 - Brad Pitt
+3 - Mel Gibson
+4 - Tom Cruise
+Lösung: 1
+
+
+Leute
+Wann wurde Ernest Hemingway geboren?
+1 - 20081897
+2 - 21071899
+3 - 23051901
+4 - 20081898
+Lösung: 2
+
+
+Pop
+Mit welcher Single schaffte es Falco 1986 auf Platz 1 der amerikanischen Billboard-Charts?
+1 - Coming Home
+2 - Jeanny
+3 - Rock me Amadeus
+4 - The Sound of Musik
+Lösung: 3
+
+
+Geschichte
+Welcher Prinz beging in Meyerling Selbstmord?
+1 - Prinz Karl Ludwig von Baden
+2 - Kronprinz Rudolf
+3 - Franz II
+4 - Kronprinz Eugen
+Lösung: 2
+
+
+Fußball
+Wo spielt der Fußballer Ciprian Deac seit 2012?
+1 - Olympique Lyon
+2 - CFR Cluj
+3 - Rapid Wien
+4 - ASC Rom
+Lösung: 2
+
+
+Politik
+In welchem Land (nach heutiger Landkarte) wurde Kofi Annan geboren?
+1 - Senegal
+2 - Ghana
+3 - Südafrika
+4 - Kamerun
+Lösung: 2
+
+
+Mode
+Welcher Filmstar ließ schon in den 1950ern die ersten Ballerinas von Salvatore Ferragamo entwerfen?
+1 - Audrey Hepburn
+2 - Marlene Dietrich
+3 - Marilyn Monroe
+4 - Claudia Cardinale
+Lösung: 1
+
+
+Literatur
+Meister Lampe ist...?
+1 - der Bär
+2 - der Fuchs
+3 - der Hase
+4 - der Storch
+Lösung: 3
+
+
+Liebe & Sex
+Wann kam in den USA die erste Antibabypille auf den Markt?
+1 - 18 August 1960
+2 - 1 Mai 1959
+3 - 15 August 1961
+4 - 1 April 1960
+Lösung: 1
+
+
+Amount Questions: 200
+Amount Categories: 51
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

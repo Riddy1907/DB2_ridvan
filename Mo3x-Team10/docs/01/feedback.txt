@@ -1,0 +1,10 @@
+Bitte beheben Sie folgende(s) Problem(e) bis spätestens Montag 18.05.20 um 7:00 Uhr, andernfalls verlieren Sie Ihren Praktikumsplatz:
+
+-	zu Abnahmekriterium 7:
+	Die Implementierung des Matchings (Fragen den Kategorien zuordnen) hat derzeit keine Laufzeitkomplexität innherhalb von O(n * log(n)).
+	-> Bitte stellen Sie sicher, dass das Abnahmekriterium vollständig erfüllt ist.
+
+- 	Ihre Applikation gibt nicht die in Aufgabe 4 geforderten Informationen auf der Konsole aus.
+
+~~~~~~~~
+Hinweis: Sie haben Checkstyle und/oder SpotBugs Warnungen - bitte prüfen (Gradle -> Tasks -> verification -> check).
